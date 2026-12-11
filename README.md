@@ -30,4 +30,4 @@ I love looking at a program and figuring out how to build it myself from scratch
 ---
 
 ### 🚀 Check out my latest work!
-Feel free to explore my latest projects, [Movies Lists](https://andre-slr.github.io/Movies-Lists/) and [Cupos SIIAU](andre-slr.github.io/cupos-siiau/)
+Feel free to explore my latest projects, [Movies Lists](https://andre-slr.github.io/Movies-Lists/) and [Cupos SIIAU](https://andre-slr.github.io/cupos-siiau/)
